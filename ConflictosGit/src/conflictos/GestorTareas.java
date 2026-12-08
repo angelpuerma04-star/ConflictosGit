@@ -5,8 +5,10 @@ public class GestorTareas {
 		
 		if(tareasPendientes == 0) {
 			System.out.println("No hay tareas pendientes");
-		}	else {
+		}	else if(tareasPendientes >= 1 && tareasPendientes <= 10) {
 			System.out.println("Hay: " + tareasPendientes + " tareas pendientes");
+		}	else if(tareasPendientes > 10) {
+			System.out.println("Acumulación de tareas");
 		}
 		return "Tareas pendientes: " + tareasPendientes;
 	}
